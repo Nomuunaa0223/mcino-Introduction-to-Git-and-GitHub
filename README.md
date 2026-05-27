@@ -1,21 +1,17 @@
 # Simple Interest Calculator
 
-This project contains a Bash script to calculate simple interest.
+A calculator that calculates simple interest given principal, annual rate of interest, and time period in years.
 
-## Features
-- Accepts user input
-- Calculates simple interest
-- Uses principal amount, rate of interest, and time period
+## Input
+- Principal amount
+- Rate of interest
+- Time period
+
+## Output
+- Simple interest
 
 ## Formula
 Simple Interest = (Principal × Rate × Time) / 100
 
-## Technologies Used
-- Bash Shell Script
-
-## Author
-Nomuunaa
-_© 2022 XYZ, Inc._
-# Simple Interest Calculator
-
-This project calculates simple interest using Bash script.
+## File
+simple-interest.sh
